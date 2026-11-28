@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NanoSense AI · 고장 나기 전에 필터 상태를 알아보세요</title>
+<title>NanoSense AI · 고장 나기 전에 먼저 알려주는 필터</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -291,10 +291,10 @@ h1,h2,h3{letter-spacing:-.02em}
   <div class="wrap">
     <a class="logo" href="#top"><i aria-hidden="true"></i>NanoSense <b>AI</b></a>
     <div class="navlinks">
-      <a href="#problem">문제</a>
-      <a href="#how">작동 방식</a>
+      <a href="#problem">문제점</a>
+      <a href="#how">작동 원리</a>
       <a href="#result">실험실 결과</a>
-      <a class="btn btn-primary" href="#pilot">파일럿 시작</a>
+      <a class="btn btn-primary" href="#pilot">파일럿 문의</a>
     </div>
   </div>
 </nav>
@@ -305,20 +305,20 @@ h1,h2,h3{letter-spacing:-.02em}
     <div class="eyebrow">자가발전 센싱 · 엣지 AI</div>
     <h1 style="margin-top:26px">
       <span class="line"><span>고장 나기</span></span>
-      <span class="line"><span><em class="s">전에,</em></span></span>
-      <span class="line"><span>필터 상태를 알아보세요.</span></span>
+      <span class="line"><span><em class="s">전에</em> 먼저</span></span>
+      <span class="line"><span>알려주는 필터.</span></span>
     </h1>
-    <p class="lead">스스로 상태를 아는 산업용 백필터. 자가발전 센싱과 AI가 각 필터의 상태를 실시간으로 알려 줍니다.</p>
+    <p class="lead">스스로 상태를 알려 주는 산업용 백필터. 전원 없이 신호를 만드는 센싱과 AI가 필터 하나하나의 상태를 실시간으로 알려 드립니다.</p>
     <div class="ctas">
-      <a class="btn btn-primary" href="#how">작동 방식 보기
+      <a class="btn btn-primary" href="#how">작동 원리 보기
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
       </a>
-      <a class="btn btn-ghost" href="#pilot">파일럿, 시작해 볼까요?</a>
+      <a class="btn btn-ghost" href="#pilot">함께 파일럿 해보실래요?</a>
     </div>
     <div class="hero-meta">
       <span>실험실 분류 정확도 99%</span>
-      <span>센싱 소자에 외부 전원 불필요</span>
-      <span>문제 구획을 짚어냅니다</span>
+      <span>센싱 소자에 별도 전원 불필요</span>
+      <span>문제 구획을 바로 확인</span>
     </div>
   </div>
   <div class="scrollcue" aria-hidden="true">스크롤<i></i></div>
@@ -327,28 +327,28 @@ h1,h2,h3{letter-spacing:-.02em}
 <section class="problem" id="problem">
   <div class="wrap problem-grid">
     <div>
-      <div class="eyebrow rv">현재</div>
-      <h2 class="rv d1">백필터는 <em class="s">눈을 감은 채</em> 일합니다.</h2>
-      <p class="sub rv d2">백하우스 안에서는 각 여과포의 실제 상태를 알려 주는 것이 없습니다. 정비는 시간표와 추측에 의존합니다.</p>
-      <div class="costs rv d3" aria-label="치르는 비용">
-        <span class="cost">낭비되는 에너지</span>
-        <span class="cost">마모되는 여과포</span>
-        <span class="cost">배출</span>
-        <span class="cost">예기치 않은 가동 중단</span>
+      <div class="eyebrow rv">지금의 현실</div>
+      <h2 class="rv d1">백필터는 <em class="s">깜깜이</em>로 돌아갑니다.</h2>
+      <p class="sub rv d2">백하우스 안에는 여과포 하나하나의 상태를 알려 주는 장치가 없습니다. 정비는 정해진 주기와 경험에 의존할 수밖에 없습니다.</p>
+      <div class="costs rv d3" aria-label="발생하는 비용">
+        <span class="cost">에너지 낭비</span>
+        <span class="cost">여과포 조기 마모</span>
+        <span class="cost">배출 증가</span>
+        <span class="cost">갑작스러운 가동 중단</span>
       </div>
     </div>
     <div class="pains">
-      <div class="pain rv">필요가 아니라 시간표에 맞춰 청소합니다.<small>펄스 청소는 여과포가 필요로 하든 아니든 타이머를 따릅니다.</small></div>
-      <div class="pain rv d1">막혔을까요, 파열됐을까요? 아무도 알 수 없습니다.<small>문제가 생기기 전까지 각 여과포의 상태는 드러나지 않습니다.</small></div>
-      <div class="pain rv d2">알게 될 때는 이미 큰 비용이 든 뒤입니다.<small>눈에 보일 때는 이미 비용과 배출로 나타난 뒤입니다.</small></div>
+      <div class="pain rv">필요할 때가 아니라, 정해진 시간에 청소합니다.<small>펄스 청소는 여과포 상태와 상관없이 타이머에 맞춰 작동합니다.</small></div>
+      <div class="pain rv d1">막힌 건지 찢어진 건지, 알 길이 없습니다.<small>문제가 터지기 전까지 여과포의 상태는 보이지 않습니다.</small></div>
+      <div class="pain rv d2">알았을 때는 이미 비용이 커진 뒤입니다.<small>눈에 띄는 순간에는 이미 전기요금과 굴뚝 배출로 나타납니다.</small></div>
     </div>
   </div>
 </section>
 
 <div class="marquee" aria-hidden="true">
   <div class="track">
-    <span>원단이 곧 <em class="s">센서</em></span><span>자가발전 센싱</span><span>AI가 패턴을 읽습니다</span><span>정확한 구획에 정확한 경보</span>
-    <span>원단이 곧 <em class="s">센서</em></span><span>자가발전 센싱</span><span>AI가 패턴을 읽습니다</span><span>정확한 구획에 정확한 경보</span>
+    <span>원단이 곧 <em class="s">센서</em></span><span>전원 없는 자가발전 센싱</span><span>AI가 패턴을 해석</span><span>정확한 구획에 정확한 경보</span>
+    <span>원단이 곧 <em class="s">센서</em></span><span>전원 없는 자가발전 센싱</span><span>AI가 패턴을 해석</span><span>정확한 구획에 정확한 경보</span>
   </div>
 </div>
 
@@ -356,15 +356,15 @@ h1,h2,h3{letter-spacing:-.02em}
   <div class="flow-sticky" id="flowSticky" data-step="1">
     <div class="wrap flow-grid">
       <div>
-        <div class="eyebrow">원단을 만나보세요</div>
+        <div class="eyebrow">원단이 센서가 되는 원리</div>
         <h2>원단이 곧 <em class="s">센서</em>입니다.</h2>
-        <p class="intro">먼지가 원단에 닿으면, 원단이 스스로 신호를 만듭니다. 센싱 소자에는 외부 전원이 필요 없습니다.</p>
+        <p class="intro">먼지가 닿는 순간, 원단이 스스로 신호를 만들어 냅니다. 센싱 소자에는 별도 전원이 필요 없습니다.</p>
         <div class="steps" id="steps">
           <div class="rail" aria-hidden="true"><span id="rail"></span></div>
-          <div class="step on" data-i="1"><div class="dot">1</div><h3>먼지가 원단에 닿습니다</h3><p>여과포에 부딪히는 모든 입자는 원단이 감지할 수 있는 하나의 사건입니다.</p></div>
-          <div class="step" data-i="2"><div class="dot">2</div><h3>원단이 스스로 신호를 만듭니다</h3><p>센싱 레이어가 그 접촉을 전기 신호로 바꿉니다. 소자에는 배터리나 배선이 필요 없습니다.</p></div>
-          <div class="step" data-i="3"><div class="dot">3</div><h3>AI가 신호 패턴을 읽습니다</h3><p>모델이 각 측정값을 정상, 막힘, 파열 중 하나로 분류합니다.</p></div>
-          <div class="step" data-i="4"><div class="dot">4</div><h3>정확한 구획에 정확한 경보</h3><p>가동 중단으로 이어지기 전에, 어느 구획을 살펴야 하는지 알 수 있습니다.</p></div>
+          <div class="step on" data-i="1"><div class="dot">1</div><h3>먼지가 원단에 닿습니다</h3><p>여과포에 부딪히는 먼지 입자 하나하나를 원단이 감지합니다.</p></div>
+          <div class="step" data-i="2"><div class="dot">2</div><h3>원단이 스스로 신호를 만듭니다</h3><p>센싱 레이어가 접촉을 전기 신호로 바꿉니다. 배터리도, 소자 쪽 배선도 필요 없습니다.</p></div>
+          <div class="step" data-i="3"><div class="dot">3</div><h3>AI가 신호 패턴을 해석합니다</h3><p>모델이 신호를 정상·막힘·파열 중 하나로 판별합니다.</p></div>
+          <div class="step" data-i="4"><div class="dot">4</div><h3>정확한 구획에 정확한 경보</h3><p>가동이 멈추기 전에, 어느 구획을 점검해야 하는지 바로 알 수 있습니다.</p></div>
         </div>
       </div>
       <div class="stage" aria-label="센싱 흐름 애니메이션">
@@ -391,9 +391,9 @@ h1,h2,h3{letter-spacing:-.02em}
     <div class="states-head">
       <div>
         <div class="eyebrow rv">세 가지 상태</div>
-        <h2 class="rv d1">측정값마다 <em class="s">하나</em>만 알려 줍니다.</h2>
+        <h2 class="rv d1">신호 하나로 <em class="s">상태가 보입니다.</em></h2>
       </div>
-      <p class="rv d2">AI가 모든 신호를 세 가지 상태 중 하나로 분류하므로, 받는 경보가 곧 판단입니다.</p>
+      <p class="rv d2">AI가 모든 신호를 세 가지 상태로 분류하기 때문에, 받는 경보가 곧 판단 결과입니다.</p>
     </div>
     <div class="scope rv d2">
       <div class="tabs" role="tablist" aria-label="필터 상태">
@@ -406,10 +406,10 @@ h1,h2,h3{letter-spacing:-.02em}
         <div class="scope-info">
           <div class="k" id="stateK">상태 01</div>
           <h3 id="stateH">정상</h3>
-          <p id="stateP">여과포가 정상적으로 작동하고 있습니다. 조치가 필요 없고, 청소 주기도 낭비되지 않습니다.</p>
+          <p id="stateP">여과포가 제 역할을 하고 있습니다. 조치할 필요도, 불필요한 청소도 없습니다.</p>
         </div>
       </div>
-      <div class="scope-foot">파형은 설명을 위한 예시이며 실측 데이터가 아닙니다.</div>
+      <div class="scope-foot">파형은 이해를 돕기 위한 예시이며, 실측 데이터가 아닙니다.</div>
     </div>
   </div>
 </section>
@@ -419,20 +419,20 @@ h1,h2,h3{letter-spacing:-.02em}
     <div class="rv">
       <div class="eyebrow">실험실 결과</div>
       <div class="big" style="margin-top:26px"><span id="count">99</span><sup>%</sup></div>
-      <p class="big-cap">실험실 프로토타입의 분류 정확도.<small>실험실 단계의 프로토타입입니다. 다음 단계는 산업 현장 테스트입니다.</small></p>
+      <p class="big-cap">실험실 프로토타입에서의 분류 정확도<small>실험실 단계의 프로토타입이며, 다음 목표는 산업 현장 테스트입니다.</small></p>
     </div>
     <div class="feats">
       <div class="feat rv d1">
         <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
-        <div><h3>자가발전 센싱 레이어</h3><p>원단이 스스로 신호를 만듭니다. 센싱 소자에는 외부 전원이 필요 없습니다.</p></div>
+        <div><h3>전원이 필요 없는 센싱 레이어</h3><p>원단이 스스로 신호를 만들기 때문에 센싱 소자에 별도 전원이 필요 없습니다.</p></div>
       </div>
       <div class="feat rv d2">
         <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></svg></div>
-        <div><h3>여과포와 함께 교체</h3><p>따로 관리할 센서가 없습니다. 여과포와 함께 들어가고 함께 나옵니다.</p></div>
+        <div><h3>여과포와 함께 교체</h3><p>따로 관리할 센서가 없습니다. 여과포를 교체할 때 함께 들어가고 함께 나옵니다.</p></div>
       </div>
       <div class="feat rv d3">
         <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/></svg></div>
-        <div><h3>문제 구획을 짚어냅니다</h3><p>경보가 문제의 위치를 알려 주므로, 작업자가 곧바로 찾아갑니다.</p></div>
+        <div><h3>문제 구획을 바로 확인</h3><p>경보가 문제 위치를 알려 주기 때문에, 작업자가 곧장 해당 구획으로 갈 수 있습니다.</p></div>
       </div>
     </div>
   </div>
@@ -442,13 +442,13 @@ h1,h2,h3{letter-spacing:-.02em}
   <div class="wrap">
     <div class="cta-card rv">
       <div class="eyebrow">다음 단계</div>
-      <h2 style="margin-top:22px"><em class="s">파일럿</em>, 시작해 볼까요?</h2>
-      <p class="l">실제 필터에서 함께 테스트해 봅시다.</p>
+      <h2 style="margin-top:22px"><em class="s">파일럿</em>, 함께 해보실래요?</h2>
+      <p class="l">실제 필터에서 직접 검증해 보고 싶습니다.</p>
       <div class="row">
         <button class="btn btn-primary" type="button" data-open-mail>이메일 보내기
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </button>
-        <button class="btn btn-ghost" type="button" data-copy>이메일 복사</button>
+        <button class="btn btn-ghost" type="button" data-copy>이메일 주소 복사</button>
         <span class="mail">Hajaralmijlad@gmail.com</span>
       </div>
       <div class="team">
@@ -460,8 +460,8 @@ h1,h2,h3{letter-spacing:-.02em}
 
 <div class="modal" id="mailModal" role="dialog" aria-modal="true" aria-labelledby="mailTitle">
   <div class="modal-box">
-    <h3 id="mailTitle">Hajar Almijlad에게 연락하기</h3>
-    <p>백필터 파일럿에 대해 메시지를 보내 주세요.</p>
+    <h3 id="mailTitle">Hajar Almijlad에게 문의하기</h3>
+    <p>백필터 파일럿에 관심이 있으시면 메일을 보내 주세요.</p>
     <div class="mailbox">
       <label for="mailField" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">이메일 주소</label>
       <input id="mailField" type="text" value="Hajaralmijlad@gmail.com" readonly>
@@ -478,7 +478,7 @@ h1,h2,h3{letter-spacing:-.02em}
 <footer>
   <div class="wrap">
     <span>NanoSense AI · 산업용 백필터를 위한 자가발전 센싱과 AI.</span>
-    <span>실험실 단계의 프로토타입입니다. 다음 단계는 산업 현장 테스트입니다.</span>
+    <span>실험실 단계의 프로토타입입니다. 다음 목표는 산업 현장 테스트입니다.</span>
   </div>
 </footer>
 
@@ -682,9 +682,9 @@ h1,h2,h3{letter-spacing:-.02em}
   (function(){
     const c = document.getElementById('stateCanvas'); let S = fit(c), live = false, state = 'n';
     const info = {
-      n:{k:'상태 01', h:'정상', p:'여과포가 정상적으로 작동하고 있습니다. 조치가 필요 없고, 청소 주기도 낭비되지 않습니다.', col:'#7fe6ff'},
+      n:{k:'상태 01', h:'정상', p:'여과포가 제 역할을 하고 있습니다. 조치할 필요도, 불필요한 청소도 없습니다.', col:'#7fe6ff'},
       c:{k:'상태 02', h:'막힘', p:'먼지가 쌓여 공기 흐름이 나빠지고 있습니다. 다음 타이머를 기다리지 말고 지금 이 구획을 청소하세요.', col:'#f2c14e'},
-      r:{k:'상태 03', h:'파열', p:'원단이 찢어져 먼지가 새어 나가고 있습니다. 배출과 손상이 커지기 전에 여과포를 교체하세요.', col:'#ff8f8f'}
+      r:{k:'상태 03', h:'파열', p:'원단이 찢어져 먼지가 그대로 빠져나가고 있습니다. 배출과 손상이 커지기 전에 여과포를 교체하세요.', col:'#ff8f8f'}
     };
     const tabs = [...document.querySelectorAll('.tab')], panel = document.getElementById('scopePanel');
     function select(s, focus){
